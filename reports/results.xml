@@ -1,0 +1,14 @@
+<testsuites id="" name="" tests="3" failures="0" skipped="0" errors="0" time="11.94775">
+<testsuite name="CustomerLoginInvalid.spec.ts" timestamp="2026-12-17T15:12:42.336Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.741" errors="0">
+<testcase name="Customer Login with invalid Credentials @master" classname="CustomerLoginInvalid.spec.ts" time="3.741">
+</testcase>
+</testsuite>
+<testsuite name="CustomerLoginValid.spec.ts" timestamp="2026-12-17T15:12:42.336Z" hostname="chromium" tests="1" failures="0" skipped="0" time="3.216" errors="0">
+<testcase name="Customer Login with valid Credentials @master" classname="CustomerLoginValid.spec.ts" time="3.216">
+</testcase>
+</testsuite>
+<testsuite name="CustomerRegistration.spec.ts" timestamp="2026-12-17T15:12:42.336Z" hostname="chromium" tests="1" failures="0" skipped="0" time="2.839" errors="0">
+<testcase name="Customer Registration @master" classname="CustomerRegistration.spec.ts" time="2.839">
+</testcase>
+</testsuite>
+</testsuites>

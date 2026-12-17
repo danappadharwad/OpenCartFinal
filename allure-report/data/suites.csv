@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3865","Customer Login with valid Credentials @master","chromium","2026-12-17","passed","2026-12-17","","CustomerLogin.spec.ts","",""
+"","3741","Customer Login with invalid Credentials @master","chromium","2026-12-17","passed","2026-12-17","","CustomerLoginInvalid.spec.ts","",""
+"","2839","Customer Registration @master","chromium","2026-12-17","passed","2026-12-17","","CustomerRegistration.spec.ts","",""
+"","3216","Customer Login with valid Credentials @master","chromium","2026-12-17","passed","2026-12-17","","CustomerLoginValid.spec.ts","",""
